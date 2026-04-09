@@ -1,0 +1,35 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "agriprice-for-farmers",
+          "appId": "1:609030104633:android:9bd9a6b206906f66edcfe8",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "agriprice-for-farmers",
+          "configurations": {
+            "android": "1:609030104633:android:9bd9a6b206906f66edcfe8",
+            "ios": "1:609030104633:ios:b27e2aef75739578edcfe8",
+            "web": "1:609030104633:web:896bcf41189a75ebedcfe8"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "auth": {
+    "providers": {
+      "anonymous": true,
+      "emailPassword": true
+    }
+  }
+}

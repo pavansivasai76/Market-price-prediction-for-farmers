@@ -1,0 +1,146 @@
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources
+
+> Task :gradle:compileKotlin
+w: file:///C:/flutter/packages/flutter_tools/gradle/src/main/kotlin/DependencyVersionChecker.kt:183:39 'getter for minSdkVersion: AndroidVersion' is deprecated. Will be removed in v9.0
+
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:classes
+> Task :gradle:jar
+> Task :clean
+> Task :app:externalNativeBuildCleanDebug
+> Task :app:externalNativeBuildCleanProfile
+> Task :app:externalNativeBuildCleanRelease
+> Task :app:clean UP-TO-DATE
+> Task :cloud_firestore:clean UP-TO-DATE
+> Task :firebase_auth:clean UP-TO-DATE
+> Task :firebase_core:clean UP-TO-DATE
+> Task :firebase_messaging:clean UP-TO-DATE
+> Task :app:DebugMinSdkCheck
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:compileFlutterBuildDebug
+> Task :app:packJniLibsflutterBuildDebug
+> Task :cloud_firestore:preBuild UP-TO-DATE
+> Task :cloud_firestore:preDebugBuild UP-TO-DATE
+> Task :firebase_auth:preBuild UP-TO-DATE
+> Task :firebase_auth:preDebugBuild UP-TO-DATE
+> Task :cloud_firestore:writeDebugAarMetadata
+> Task :firebase_auth:writeDebugAarMetadata
+> Task :firebase_core:preBuild UP-TO-DATE
+> Task :firebase_core:preDebugBuild UP-TO-DATE
+> Task :firebase_messaging:preBuild UP-TO-DATE
+> Task :firebase_messaging:preDebugBuild UP-TO-DATE
+> Task :firebase_core:writeDebugAarMetadata
+> Task :app:cleanMergeDebugAssets UP-TO-DATE
+> Task :firebase_messaging:writeDebugAarMetadata
+> Task :app:mergeDebugShaders
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :cloud_firestore:mergeDebugShaders
+> Task :cloud_firestore:compileDebugShaders NO-SOURCE
+> Task :cloud_firestore:generateDebugAssets UP-TO-DATE
+> Task :cloud_firestore:packageDebugAssets
+> Task :app:checkDebugAarMetadata
+> Task :firebase_auth:mergeDebugShaders
+> Task :firebase_auth:compileDebugShaders NO-SOURCE
+> Task :firebase_auth:generateDebugAssets UP-TO-DATE
+> Task :firebase_auth:packageDebugAssets
+> Task :firebase_core:mergeDebugShaders
+> Task :firebase_core:compileDebugShaders NO-SOURCE
+> Task :firebase_core:generateDebugAssets UP-TO-DATE
+> Task :firebase_core:packageDebugAssets
+> Task :firebase_messaging:mergeDebugShaders
+> Task :firebase_messaging:compileDebugShaders NO-SOURCE
+> Task :firebase_messaging:generateDebugAssets UP-TO-DATE
+> Task :firebase_messaging:packageDebugAssets
+> Task :app:mergeDebugAssets
+> Task :app:copyFlutterAssetsDebug
+> Task :app:generateDebugResValues
+> Task :app:processDebugGoogleServices
+> Task :cloud_firestore:generateDebugResValues
+> Task :cloud_firestore:generateDebugResources
+> Task :cloud_firestore:packageDebugResources
+> Task :firebase_auth:generateDebugResValues
+> Task :firebase_auth:generateDebugResources
+> Task :firebase_auth:packageDebugResources
+> Task :firebase_core:generateDebugResValues
+> Task :firebase_core:generateDebugResources
+> Task :firebase_core:packageDebugResources
+> Task :firebase_messaging:generateDebugResValues
+> Task :firebase_messaging:generateDebugResources
+> Task :firebase_messaging:packageDebugResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:packageDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :cloud_firestore:extractDeepLinksDebug
+> Task :firebase_auth:extractDeepLinksDebug
+> Task :firebase_core:extractDeepLinksDebug
+> Task :firebase_messaging:extractDeepLinksDebug
+> Task :cloud_firestore:compileDebugLibraryResources
+> Task :app:parseDebugLocalResources
+> Task :app:mergeDebugResources
+
+> Task :cloud_firestore:processDebugManifest
+package="io.flutter.plugins.firebase.firestore" found in source AndroidManifest.xml: C:\Users\pavan\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore-5.6.12\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.firebase.firestore" from the source AndroidManifest.xml: C:\Users\pavan\AppData\Local\Pub\Cache\hosted\pub.dev\cloud_firestore-5.6.12\android\src\main\AndroidManifest.xml.
+
+> Task :firebase_messaging:processDebugManifest
+package="io.flutter.plugins.firebase.messaging" found in source AndroidManifest.xml: C:\Users\pavan\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.firebase.messaging" from the source AndroidManifest.xml: C:\Users\pavan\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_messaging-15.2.10\android\src\main\AndroidManifest.xml.
+
+> Task :firebase_auth:processDebugManifest
+package="io.flutter.plugins.firebase.auth" found in source AndroidManifest.xml: C:\Users\pavan\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-5.7.0\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.firebase.auth" from the source AndroidManifest.xml: C:\Users\pavan\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_auth-5.7.0\android\src\main\AndroidManifest.xml.
+
+> Task :firebase_core:processDebugManifest
+package="io.flutter.plugins.firebase.core" found in source AndroidManifest.xml: C:\Users\pavan\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-3.15.2\android\src\main\AndroidManifest.xml.
+Setting the namespace via the package attribute in the source AndroidManifest.xml is no longer supported, and the value is ignored.
+Recommendation: remove package="io.flutter.plugins.firebase.core" from the source AndroidManifest.xml: C:\Users\pavan\AppData\Local\Pub\Cache\hosted\pub.dev\firebase_core-3.15.2\android\src\main\AndroidManifest.xml.
+
+> Task :cloud_firestore:parseDebugLocalResources
+
+> Task :app:processDebugMainManifest FAILED
+C:\Users\pavan\OneDrive\Desktop\app\agriprice\android\app\src\debug\AndroidManifest.xml Error:
+	uses-sdk:minSdkVersion 21 cannot be smaller than version 23 declared in library [com.google.firebase:firebase-auth:23.2.1] C:\Users\pavan\.gradle\caches\8.12\transforms\2aa3f59f4db98380ad58aa36e6094b0d\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml as the library might be using APIs not available in 21
+	Suggestion: use a compatible library with a minSdk of at most 21,
+		or increase this project's minSdk version to at least 23,
+		or use tools:overrideLibrary="com.google.firebase.auth" to force usage (may lead to runtime failures)
+
+See https://developer.android.com/r/studio-ui/build/manifest-merger for more information about the manifest merger.
+
+
+[Incubating] Problems report is available at: file:///C:/Users/pavan/OneDrive/Desktop/app/agriprice/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:processDebugMainManifest'.
+> Manifest merger failed : uses-sdk:minSdkVersion 21 cannot be smaller than version 23 declared in library [com.google.firebase:firebase-auth:23.2.1] C:\Users\pavan\.gradle\caches\8.12\transforms\2aa3f59f4db98380ad58aa36e6094b0d\transformed\jetified-firebase-auth-23.2.1\AndroidManifest.xml as the library might be using APIs not available in 21
+  	Suggestion: use a compatible library with a minSdk of at most 21,
+  		or increase this project's minSdk version to at least 23,
+  		or use tools:overrideLibrary="com.google.firebase.auth" to force usage (may lead to runtime failures)
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.12/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 29s
+65 actionable tasks: 58 executed, 7 up-to-date

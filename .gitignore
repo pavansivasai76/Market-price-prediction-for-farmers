@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Custom project output files
+analyze_*.txt
+ip.txt
+output.txt
+backend/output.txt
+
+# OS Files
+.DS_Store
+Thumbs.db

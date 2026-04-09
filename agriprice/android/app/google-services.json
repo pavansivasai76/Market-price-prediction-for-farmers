@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "609030104633",
+    "project_id": "agriprice-for-farmers",
+    "storage_bucket": "agriprice-for-farmers.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:609030104633:android:9bd9a6b206906f66edcfe8",
+        "android_client_info": {
+          "package_name": "com.agriprice.agriprice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOOBoFJ1NNlqPh977tkbElM0GaPhN0g5A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,59 @@
+Initialized native services in: C:\Users\pavan\.gradle\native
+Initialized jansi services in: C:\Users\pavan\.gradle\native
+The client will now receive all logging from the daemon (pid: 16916). The daemon log file: C:\Users\pavan\.gradle\daemon\8.12\daemon-16916.out.log
+Starting 4th build in daemon [uptime: 38 mins 15.138 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 8 GiB, non-heap usage: 4% of 4 GiB]
+Using 16 worker leases.
+Invalidating in-memory cache of C:\Users\pavan\OneDrive\Desktop\app\agriprice\android\.gradle\8.12\fileHashes\fileHashes.bin
+Invalidating in-memory cache of C:\Users\pavan\OneDrive\Desktop\app\agriprice\android\.gradle\8.12\fileHashes\resourceHashesCache.bin
+Now considering [C:\Users\pavan\OneDrive\Desktop\app\agriprice\android, C:\flutter\packages\flutter_tools\gradle] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Now considering [C:\flutter\packages\flutter_tools\gradle, C:\Users\pavan\OneDrive\Desktop\app\agriprice\android] as hierarchies to watch
+Invalidating in-memory cache of C:\flutter\packages\flutter_tools\gradle\.gradle\buildOutputCleanup\outputFiles.bin
+
+> Configure project :gradle
+Evaluating project ':gradle' using build file 'C:\flutter\packages\flutter_tools\gradle\build.gradle.kts'.
+Resolved plugin [id: 'org.gradle.java-gradle-plugin']
+Resolved plugin [id: 'org.gradle.groovy']
+Resolved plugin [id: 'org.gradle.kotlin.kotlin-dsl', version: '5.1.2']
+Resolved plugin [id: 'org.jetbrains.kotlin.jvm', version: '1.9.20']
+Invalidating in-memory cache of C:\Users\pavan\.gradle\caches\journal-1\file-access.bin
+Invalidating in-memory cache of C:\Users\pavan\.gradle\caches\8.12\fileHashes\fileHashes.bin
+Invalidating in-memory cache of C:\Users\pavan\.gradle\caches\8.12\fileHashes\resourceHashesCache.bin
+Using Kotlin Gradle Plugin gradle85 variant
+kotlin scripting plugin: created the scripting discovery configuration: kotlinScriptDef
+kotlin scripting plugin: created the scripting discovery configuration: testKotlinScriptDef
+file or directory 'C:\flutter\packages\flutter_tools\gradle\src\main\java', not found
+Resolved plugin [id: 'dev.flutter.flutter-plugin-loader', version: '1.0.0']
+Resolved plugin [id: 'com.android.application', version: '8.7.3', apply: false]
+Resolved plugin [id: 'com.google.gms.google-services', version: '4.3.15', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '2.1.0', apply: false]
+Resolve mutations for :gradle:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker,5,main]) started.
+:gradle:checkKotlinGradlePluginConfigurationErrors (Thread[Execution worker Thread 7,5,main]) started.
+Invalidating in-memory cache of C:\flutter\packages\flutter_tools\gradle\.gradle\8.12\executionHistory\executionHistory.bin
+
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+Skipping task ':gradle:checkKotlinGradlePluginConfigurationErrors' as task onlyIf 'errorDiagnostics are present' is false.
+Resolve mutations for :gradle:compileKotlin (Thread[Execution worker Thread 7,5,main]) started.
+:gradle:compileKotlin (Thread[Execution worker Thread 7,5,main]) started.
+Resolve mutations for :gradle:pluginDescriptors (Thread[Execution worker Thread 3,5,main]) started.
+:gradle:pluginDescriptors (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:pluginDescriptors UP-TO-DATE
+Caching disabled for task ':gradle:pluginDescriptors' because:
+  Build cache is disabled
+  Not worth caching
+Skipping task ':gradle:pluginDescriptors' as it is up-to-date.
+Resolve mutations for :gradle:processResources (Thread[Execution worker Thread 3,5,main]) started.
+:gradle:processResources (Thread[Execution worker Thread 3,5,main]) started.
+
+> Task :gradle:processResources
+Caching disabled for task ':gradle:processResources' because:
+  Build cache is disabled
+  Not worth caching
+Task ':gradle:processResources' is not up-to-date because:
+  Value of input property 'rootSpec$1.filteringCharset' has changed for task ':gradle:processResources'
+  Value of input property 'rootSpec$2.filteringCharset' has changed for task ':gradle:processResources'
+file or directory 'C:\flutter\packages\flutter_tools\gradle\src\main\resources', not found
+Terminate batch job (Y/N)? ^C
